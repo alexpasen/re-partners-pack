@@ -1,0 +1,15 @@
+# Binaries
+bin/
+
+terraform/.terraform/
+terraform/bootstrap.zip
+terraform/terraform.tfstate*
+terraform/.terraform.lock.hcl
+
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
